@@ -13,6 +13,7 @@
       "gdb"
       "lsusb"
       "minicom"
+      "opencode"
       "sdl2"
     ];
     casks = [
@@ -29,7 +30,6 @@
       "intellij-idea"
       "lm-studio"
       "obsidian"
-      "ollama-app"
       "nikitabobko/tap/aerospace"
       "raycast"
       "secretive"
