@@ -20,6 +20,11 @@
         metrics = false;
       };
       base_keymap = "JetBrains";
+      # Pin the classic layout: settings.json is read-only, so Zed can't preserve it across default changes.
+      project_panel.dock = "left";
+      git_panel.dock = "left";
+      outline_panel.dock = "left";
+      agent.dock = "right";
       ui_font_size = 16;
       buffer_font_size = 15;
       theme = {
