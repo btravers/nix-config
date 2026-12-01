@@ -280,11 +280,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1796081763,
-        "narHash": "sha256-yPeIok3LtBYAseIbJ+YPYCnx8Ks+vFX3GV4JJyrL7lM=",
+        "lastModified": 1796083321,
+        "narHash": "sha256-NJzfcCyETF21GJ8/db4vQ6czX4dlrqZPYLZ/5eGxTS0=",
         "owner": "btravers",
         "repo": "mcp-brain",
-        "rev": "e11e49f14dd8e739c8e688792a5edb2743de709b",
+        "rev": "18021d3ac838f79e35a258bb290cec0beb47711a",
         "type": "github"
       },
       "original": {
