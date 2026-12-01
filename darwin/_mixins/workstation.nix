@@ -7,6 +7,7 @@
   home-manager.users.${username}.imports = [ ../../home-manager/workstation.nix ];
 
   nix-homebrew.taps."nikitabobko/homebrew-tap" = inputs.homebrew-aerospace;
+  nix-homebrew.taps."ddalcu/homebrew-mlx-serve" = inputs.homebrew-mlx-serve;
 
   homebrew = {
     brews = [
@@ -29,6 +30,7 @@
       "google-chrome"
       "intellij-idea"
       "lm-studio"
+      "ddalcu/mlx-serve/mlx-serve"
       "obsidian"
       "nikitabobko/tap/aerospace"
       "raycast"

@@ -49,6 +49,10 @@
       url = "github:nikitabobko/homebrew-tap";
       flake = false;
     };
+    homebrew-mlx-serve = {
+      url = "github:ddalcu/mlx-serve";
+      flake = false;
+    };
 
     nix-index-database = {
       url = "github:nix-community/nix-index-database";

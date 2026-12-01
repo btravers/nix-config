@@ -8,6 +8,7 @@
     ./brain.nix
     ./containers.nix
     ./mcp.nix
+    ./mlx-serve.nix
     ./opencode.nix
     ./secretive.nix
   ];
