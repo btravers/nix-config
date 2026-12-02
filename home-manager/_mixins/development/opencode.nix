@@ -19,7 +19,12 @@
       // {
         playwright = {
           type = "local";
-          command = [ (lib.getExe pkgs.playwright-mcp) ];
+          # --isolated: the default profile dir sits under the read-only
+          # nix PLAYWRIGHT_BROWSERS_PATH (EACCES on launch).
+          command = [
+            (lib.getExe pkgs.playwright-mcp)
+            "--isolated"
+          ];
         };
       };
     # Pinned: unpinned specs auto-update from npm/git at startup.
