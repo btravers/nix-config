@@ -1,4 +1,9 @@
-{ lib, pkgs, ... }:
+{
+  inputs,
+  lib,
+  pkgs,
+  ...
+}:
 let
   # The agent harness, the same on every workstation: one process layer
   # (superpowers), one style layer (ponytail), language servers.
@@ -30,6 +35,11 @@ in
     pkgs.typescript
     pkgs.typescript-language-server
   ];
+
+  # Plain skills, pinned by flake.lock. ~/.agents/skills serves Codex,
+  # opencode and Cursor; Claude Code only reads ~/.claude/skills.
+  home.file.".agents/skills/hallmark".source = "${inputs.hallmark}/skills/hallmark";
+  home.file.".claude/skills/hallmark".source = "${inputs.hallmark}/skills/hallmark";
 
   # Claude Code and Codex come from their vendors' installers, not Nix: both
   # ship several times a week and update themselves. Install them once if

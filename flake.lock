@@ -173,6 +173,22 @@
         "url": "https://flakehub.com/f/cachix/git-hooks.nix/0.1.941"
       }
     },
+    "hallmark": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1794398164,
+        "narHash": "sha256-xfHv/bcZcYoqEeX2hCZOADCEJ2m3tRDflKJmyiR5LNk=",
+        "owner": "Nutlope",
+        "repo": "hallmark",
+        "rev": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Nutlope",
+        "repo": "hallmark",
+        "type": "github"
+      }
+    },
     "home-manager": {
       "inputs": {
         "nixpkgs": [
@@ -455,6 +471,7 @@
         "brew-src": "brew-src",
         "catppuccin": "catppuccin",
         "determinate": "determinate",
+        "hallmark": "hallmark",
         "home-manager": "home-manager",
         "homebrew-aerospace": "homebrew-aerospace",
         "homebrew-boring-notch": "homebrew-boring-notch",

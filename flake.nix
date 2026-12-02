@@ -59,6 +59,12 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    # Design skill linked into every agent (home-manager/_mixins/development/agents.nix).
+    hallmark = {
+      url = "github:Nutlope/hallmark";
+      flake = false;
+    };
+
     # MCP server for the Obsidian vault (home-manager/_mixins/development/brain.nix).
     mcp-brain = {
       url = "github:btravers/mcp-brain";
