@@ -2,10 +2,10 @@
   description = "Nix-Darwin configuration";
 
   inputs = {
-    nixpkgs.url = "https://flakehub.com/f/NixOS/nixpkgs/0";
+    nixpkgs.url = "https://flakehub.com/f/NixOS/nixpkgs/0.2611";
 
     nix-darwin = {
-      url = "https://flakehub.com/f/nix-darwin/nix-darwin/0.2605";
+      url = "https://flakehub.com/f/nix-darwin/nix-darwin/0.2611";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
@@ -15,7 +15,7 @@
     };
 
     home-manager = {
-      url = "https://flakehub.com/f/nix-community/home-manager/0.2605";
+      url = "https://flakehub.com/f/nix-community/home-manager/0.2611";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
@@ -72,8 +72,8 @@
     };
 
     catppuccin = {
-      # Track the release branch matching nixpkgs (26.05); main targets unstable.
-      url = "github:catppuccin/nix/release-26.05";
+      # Track the release branch matching nixpkgs (26.11); main targets unstable.
+      url = "github:catppuccin/nix/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };

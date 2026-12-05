@@ -9,6 +9,11 @@
       isService = true;
       setDockerHost = true;
       settings = {
+        # Colima ignores the whole file when runtime is unset (Config.Empty).
+        runtime = "docker";
+        cpu = 4;
+        memory = 8;
+        disk = 100; # can only grow once the VM exists
         vmType = "vz";
         rosetta = true;
         mountType = "virtiofs";

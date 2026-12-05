@@ -1,4 +1,8 @@
 { ... }:
 {
-  programs.fzf.enable = true;
+  programs.fzf = {
+    enable = true;
+    # Atuin owns Ctrl-R.
+    historyWidget.command = "";
+  };
 }
