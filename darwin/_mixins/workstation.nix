@@ -8,12 +8,15 @@
 
   nix-homebrew.taps."nikitabobko/homebrew-tap" = inputs.homebrew-aerospace;
   nix-homebrew.taps."ddalcu/homebrew-mlx-serve" = inputs.homebrew-mlx-serve;
+  nix-homebrew.taps."jundot/homebrew-omlx" = inputs.homebrew-omlx;
 
   homebrew = {
     brews = [
       "gdb"
       "lsusb"
       "minicom"
+      # Without native kernels: --with-custom-kernel needs full Xcode.
+      "jundot/omlx/omlx"
       "opencode"
       "sdl2"
     ];

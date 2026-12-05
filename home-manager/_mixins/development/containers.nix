@@ -8,6 +8,9 @@
       isActive = true;
       isService = true;
       setDockerHost = true;
+      # Colima rewrites colima.yaml itself; merge these into a writable file
+      # instead of a read-only link that keeps getting replaced.
+      mutableSettings = true;
       settings = {
         # Colima ignores the whole file when runtime is unset (Config.Empty).
         runtime = "docker";

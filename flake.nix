@@ -53,6 +53,10 @@
       url = "github:ddalcu/mlx-serve";
       flake = false;
     };
+    homebrew-omlx = {
+      url = "github:jundot/omlx";
+      flake = false;
+    };
 
     nix-index-database = {
       url = "github:nix-community/nix-index-database";

@@ -243,11 +243,11 @@
     "homebrew-cask": {
       "flake": false,
       "locked": {
-        "lastModified": 1796428275,
-        "narHash": "sha256-403ryYnBEzrDe3olRVuEar5MneueWQXyH/N2Ne7wJ+g=",
+        "lastModified": 1796429505,
+        "narHash": "sha256-EhQax2qit0TlkUo4Ow5MTFJg5+7Ak39sN6QYyJimses=",
         "owner": "homebrew",
         "repo": "homebrew-cask",
-        "rev": "a70dcdb8d01a18290c8115635c4ba8d0ffde6ccc",
+        "rev": "04eb39969e963b4d942a62d05e1e0cfedfd5082a",
         "type": "github"
       },
       "original": {
@@ -259,11 +259,11 @@
     "homebrew-core": {
       "flake": false,
       "locked": {
-        "lastModified": 1796423405,
-        "narHash": "sha256-/Iq1x8XzCDnL/dxvi17MZY4xI87zSMyt4wt+LJdXEAI=",
+        "lastModified": 1796430357,
+        "narHash": "sha256-J7x4VbKG8uSnchrM0kX1Qln6qb9V9nwD21En34Ibrnw=",
         "owner": "homebrew",
         "repo": "homebrew-core",
-        "rev": "568943b08fdfd6c7a777fd04f1bc0646996b473f",
+        "rev": "1a4cae956cee401d09dd3365b5a66f20a21bc4a2",
         "type": "github"
       },
       "original": {
@@ -285,6 +285,22 @@
       "original": {
         "owner": "ddalcu",
         "repo": "mlx-serve",
+        "type": "github"
+      }
+    },
+    "homebrew-omlx": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796394446,
+        "narHash": "sha256-ahXOwJ1//QNNKfNJAMLlj5fvdE/ZJLKzEZcldb+LRUI=",
+        "owner": "jundot",
+        "repo": "omlx",
+        "rev": "020e17c5b327fd263f30bf9251e6922b940ae366",
+        "type": "github"
+      },
+      "original": {
+        "owner": "jundot",
+        "repo": "omlx",
         "type": "github"
       }
     },
@@ -478,6 +494,7 @@
         "homebrew-cask": "homebrew-cask",
         "homebrew-core": "homebrew-core",
         "homebrew-mlx-serve": "homebrew-mlx-serve",
+        "homebrew-omlx": "homebrew-omlx",
         "homebrew-openai-tools": "homebrew-openai-tools",
         "mcp-brain": "mcp-brain",
         "nix-darwin": "nix-darwin",
