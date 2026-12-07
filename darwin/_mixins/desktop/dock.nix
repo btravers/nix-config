@@ -15,7 +15,7 @@
       "/Applications/Claude.app"
       "/Applications/Slack.app"
       "/Applications/Obsidian.app"
-      "/Applications/Spotify.app"
+      "/Applications/Nix Apps/Spotify.app"
     ];
     persistent-others = [ ];
   };

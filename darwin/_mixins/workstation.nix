@@ -1,10 +1,12 @@
-{ inputs, username, ... }:
+{ inputs, pkgs, username, ... }:
 {
   # Daily-driver Macs (air, pro): desktop apps and settings, AI agents, brain.
   # Imported from darwin/<hostname>/default.nix; the runner leaves it out.
   imports = [ ./desktop ];
 
   home-manager.users.${username}.imports = [ ../../home-manager/workstation.nix ];
+
+  environment.systemPackages = [ pkgs.spotify ];
 
   nix-homebrew.taps."nikitabobko/homebrew-tap" = inputs.homebrew-aerospace;
   nix-homebrew.taps."ddalcu/homebrew-mlx-serve" = inputs.homebrew-mlx-serve;
@@ -39,7 +41,6 @@
       "raycast"
       "secretive"
       "slack"
-      "spotify"
       "vorssaint"
       "whatsapp"
       "zed"
