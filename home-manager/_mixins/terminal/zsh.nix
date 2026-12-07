@@ -131,5 +131,7 @@
     enable = true;
     enableZshIntegration = true;
     nix-direnv.enable = true;
+    # Silence "loading/unloading" + env diff; errors (e.g. blocked .envrc) still show
+    config.global.log_format = "-";
   };
 }
